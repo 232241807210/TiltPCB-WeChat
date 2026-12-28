@@ -1,0 +1,17 @@
+{
+  "description": "芯动迷途 · 微信原生小游戏",
+  "projectname": "%E8%8A%AF%E5%8A%A8%E8%BF%B7%E9%80%94",
+  "compileType": "game",
+  "appid": "",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "urlCheck": true,
+    "uploadWithSourceMap": false
+  },
+  "packOptions": {
+    "ignore": [],
+    "include": []
+  },
+  "condition": {}
+}
